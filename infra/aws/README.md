@@ -7,14 +7,7 @@ promotes a new `@champion`, its `redeploy_inference_api` task runs
 `kubectl rollout restart` so fresh pods re-pull the promoted model from the MLflow
 registry.
 
-```
- docker-compose (local / VM)                    AWS
-   Airflow  ──(aws + kubectl rollout restart)──▶ EKS: Deployment medi-watch-inference
-   Ray, MLflow*, Postgres                         pulls image from ECR
-        │ @champion                                   │ resolves @champion
-        ▼                                             ▼
-   MLflow registry  ◀── reachable URL ─────────  inference pods
-```
+![Airflow restarts the EKS deployment, which reads the champion from the reachable model registry.](../../docs/aws.svg)
 `*` MLflow is an existing endpoint that **must be routable from the EKS VPC**.
 
 ## Prerequisites
