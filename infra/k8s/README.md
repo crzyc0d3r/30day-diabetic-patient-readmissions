@@ -44,25 +44,7 @@ state is the `mlflow-postgres` StatefulSet's PVC for tracking + registry
 metadata, MLflow's artifact PVC for run artifacts, and Airflow's metadata
 DB plus logs. Everything else is stateless.
 
-```
-   ┌──────────┐         ┌──────────────────┐
-   │ Airflow  │─DAG run→│  Ray (head+2w)   │  HPO trials
-   │ scheduler│         └──────────────────┘
-   └────┬─────┘                  │
-        │ logs / metrics         │ trial metrics
-        ▼                        ▼
-   ┌─────────────────────────────────────────┐
-   │            MLflow tracker               │  registry: medi-watch-readmission @champion
-   │  (backend: mlflow-postgres StatefulSet, │
-   │   artifacts: 5Gi PVC)                   │
-   └─────────────────┬───────────────────────┘
-                     │ resolves @champion
-                     ▼
-              ┌─────────────────┐
-              │ inference API   │  Service: 80/TCP
-              │ (HPA 2..6)      │  HealthcheckProbe -> /healthz
-              └─────────────────┘
-```
+![Kubernetes training and inference use the champion model in the MLflow registry.](../../docs/kubernetes.svg)
 
 ## Deploy the inference API
 

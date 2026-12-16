@@ -6,15 +6,13 @@ medi-watch predicts thirty-day hospital readmission for diabetic patients, end
 to end. The training and retraining loop beneath it runs on MLflow, Airflow,
 and Ray Tune, instrumented through Prometheus and Grafana.
 
-| | |
+| Component | Tools and stages |
 |---|---|
 | **Orchestration** | MLflow · Airflow · Ray Tune |
 | **Pipeline** | Notebooks 01–09 |
 | **Telemetry** | Prometheus · Grafana |
 
-> This page mirrors **[README.html](README.html)** — open that in a browser for
-> the styled version with the architecture diagram rendered inline and the
-> screenshot gallery.
+> For the styled guide and screenshot gallery, open [README.html](README.html) in a browser.
 
 ## Contents
 
@@ -52,7 +50,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 exec $SHELL          # reload PATH
 
 # 2 - in the repo: uv reads .python-version automatically
-cd medi-watch
+cd 30day-diabetic-patient-readmissions
 uv venv              # creates .venv on the pinned 3.13.2
 source .venv/bin/activate
 uv pip install -r requirements.txt
@@ -252,15 +250,7 @@ automatically on NVIDIA hosts to reserve devices for the Ray nodes, and a
 services do not collide with a minikube node. All configuration flows from
 `infra/.env`, which `doctor` validates before anything starts.
 
-```
-TRAIN & REGISTER
-  Diabetes 130 ──▶ Clean & Features ──▶ Ray Tune HPO ──▶ MLflow ──▶ Three Gates ──▶ FastAPI · K8s
-  CSV · 101k rows       NB 01–05        5 models · ASHA  track+registry  → @champion   /invocations
-                                             ▲                                             │
-SERVE & MONITOR                              │ drift ALERT → retrain                       ▼
-                                        Airflow drift ◀───────────────────────────── Prometheus
-                                       PSI · KS · Evidently                          + Grafana
-```
+![Model training, promotion, inference, drift monitoring and retraining.](docs/architecture.svg)
 
 *Architecture: raw CSV → distributed search → registry → three-gate promotion →
 champion served on Kubernetes → observed by Prometheus/Grafana →

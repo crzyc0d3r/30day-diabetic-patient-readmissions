@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="679" height="585" viewBox="0 0 679 585" role="img" aria-labelledby="title description">
+  <title id="title">Airflow restarts the EKS deployment, which reads the champion from the reachable model registry.</title>
+  <desc id="description">Airflow → Ray and MLflow. Ray and MLflow → MLflow registry and PostgreSQL. ECR image → EKS inference pods medi-watch-inference. Airflow → EKS inference pods medi-watch-inference (Rollout restart). EKS inference pods medi-watch-inference → MLflow registry and PostgreSQL (Resolve @champion via reachable URL).</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+  </defs>
+  <rect x="1" y="1" width="677" height="583" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <rect class="panel" x="8" y="8" width="297" height="517" rx="17"/>
+    <rect class="panel" x="313" y="8" width="306" height="310" rx="17"/>
+    <g class="gray"><path d="M200.19,138.41 C195.16,159.9 188.56,188.15 183.01,211.9" class="edge-bg"/><path d="M200.19,138.41 C195.16,159.9 188.56,188.15 183.01,211.9" class="edge"/><polygon class="arrow" points="186.55,212.6 180.69,221.81 179.53,210.96"/></g>
+    <g class="gray"><path d="M170.05,294.39 C168.13,327.09 165.19,377.34 162.98,415.03" class="edge-bg"/><path d="M170.05,294.39 C168.13,327.09 165.19,377.34 162.98,415.03" class="edge"/><polygon class="arrow" points="166.61,414.8 162.41,424.87 159.41,414.38"/></g>
+    <g class="gray"><path d="M466,138.41 C466,158.61 466,184.77 466,207.56" class="edge-bg"/><path d="M466,138.41 C466,158.61 466,184.77 466,207.56" class="edge"/><polygon class="arrow" points="469.61,207.36 466,217.66 462.4,207.36"/></g>
+    <g class="gray"><path d="M241.32,138.07 C262.31,157.63 290.71,181.84 319,198.99 328.74,204.9 339.17,210.46 349.81,215.64" class="edge-bg"/><path d="M241.32,138.07 C262.31,157.63 290.71,181.84 319,198.99 328.74,204.9 339.17,210.46 349.81,215.64" class="edge"/><polygon class="arrow" points="351.01,212.22 358.8,219.86 347.94,218.75"/></g>
+    <g class="gray"><path d="M410.23,298.36 C358.84,332.79 282.46,383.96 227.61,420.7" class="edge-bg"/><path d="M410.23,298.36 C358.84,332.79 282.46,383.96 227.61,420.7" class="edge"/><polygon class="arrow" points="229.74,423.62 219.17,426.36 225.72,417.63"/></g>
+    <rect fill="var(--cluster)" x="16" y="12" width="281" height="34" rx="8"/><text x="156.5" y="34.6" class="head">Docker Compose · local or VM</text>
+    <rect fill="var(--cluster)" x="430" y="12" width="72" height="34" rx="8"/><text x="466" y="34.6" class="head">AWS</text>
+    <g class="ink"><rect class="node" x="135" y="70" width="146" height="68" rx="14"/><circle class="well" cx="166" cy="104" r="20"/><use xlink:href="#i-doc" transform="translate(152.8,90.8) scale(.55)"/><text x="229" y="110" class="main">Airflow</text></g>
+    <g class="blue"><rect class="node" x="64" y="226" width="216" height="68" rx="14"/><circle class="well" cx="95" cy="260" r="20"/><use xlink:href="#i-stack" transform="translate(81.8,246.8) scale(.55)"/><text x="193" y="266" class="main">Ray and MLflow</text></g>
+    <g class="ink"><rect class="node" x="35" y="429" width="250" height="76" rx="14"/><circle class="well" cx="66" cy="467" r="20"/><use xlink:href="#i-db" transform="translate(52.8,453.8) scale(.55)"/><text x="181" y="461.5" class="main">MLflow registry and</text><text x="181" y="484.5" class="main">PostgreSQL</text></g>
+    <g class="ink"><rect class="node" x="381.5" y="70" width="169" height="68" rx="14"/><circle class="well" cx="412.5" cy="104" r="20"/><use xlink:href="#i-doc" transform="translate(399.3,90.8) scale(.55)"/><text x="487" y="110" class="main">ECR image</text></g>
+    <g class="violet"><rect class="node" x="332.5" y="222" width="267" height="76" rx="14"/><circle class="well" cx="363.5" cy="260" r="20"/><use xlink:href="#i-chip" transform="translate(350.3,246.8) scale(.55)"/><text x="487" y="254.5" class="main">EKS inference pods</text><text x="487" y="277.5" class="sub">medi-watch-inference</text></g>
+    <g class="gray"><rect class="pill" x="323" y="164.99" width="133" height="30" rx="10"/><text x="389.5" y="185.59" class="badge">Rollout restart</text></g>
+    <g class="gray"><rect class="pill" x="371.02" y="330" width="142" height="72" rx="10"/><text x="442.02" y="350.6" class="badge">Resolve</text><text x="442.02" y="371.6" class="badge">@champion via</text><text x="442.02" y="392.6" class="badge">reachable URL</text></g>
+  </g>
+</svg>
