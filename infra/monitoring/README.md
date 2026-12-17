@@ -49,7 +49,7 @@ Server-side PNG renders of the MediWatch model-KPI dashboard.
 | `dashboard-full.png` | the whole dashboard |
 | `panel-08-requests.png` | inference requests per minute, by model version |
 | `panel-09-latency.png` | scoring latency, p50 / p95 / p99 |
-| `panel-10-score.png` | predicted P(readmit=1), mean and p95 |
+| `panel-10-score.png` | predicted $`P(\mathrm{readmit}=1)`$, mean and p95 |
 | `panel-11-rows24h.png` | rows scored, last 24h |
 | `panel-12-reloads24h.png` | champion reloads, last 24h |
 | `panel-05-champion-age.png` | champion age since promotion |
