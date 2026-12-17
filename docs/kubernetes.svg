@@ -1,41 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="575" height="736" viewBox="0 0 575 736" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="952" height="880" viewBox="0 0 952 880" role="img" aria-labelledby="title description">
   <title id="title">Kubernetes training and inference use the champion model in the MLflow registry.</title>
   <desc id="description">Airflow scheduler → Ray head and two workers Hyperparameter trials (DAG run). Airflow scheduler → MLflow tracking and registry mlflow-postgres StatefulSet 5 GiB artifact volume (Logs and metrics). Ray head and two workers Hyperparameter trials → MLflow tracking and registry mlflow-postgres StatefulSet 5 GiB artifact volume (Trial metrics). MLflow tracking and registry mlflow-postgres StatefulSet 5 GiB artifact volume → Inference API TCP 80 and /healthz Autoscale from 2 to 6 pods (medi-watch-readmission @champion).</desc>
   <style>
-    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
-    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
-    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
-    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
-    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
-    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
-    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
-    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
-    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
-    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
-    @media(prefers-color-scheme:dark){
-      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
-      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
-    }
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #213a5b; }
   </style>
-  <defs>
-    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
-    <g id="i-clock" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M24 11v14l9 6"/></g>
-    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
-    <g id="i-tune" class="glyph"><path d="M5 10h21m10 0h7M5 24h7m10 0h21M5 38h19m10 0h9"/><circle cx="31" cy="10" r="5"/><circle cx="17" cy="24" r="5"/><circle cx="29" cy="38" r="5"/></g>
-  </defs>
-  <rect x="1" y="1" width="573" height="734" rx="22" class="page"/>
-  <g transform="translate(26 26)">
-    <g class="gray"><path d="M265.7,68.42 C258.13,75.78 250.23,83.58 243,91 227.26,107.14 210.43,125.22 195.64,141.42" class="edge-bg"/><path d="M265.7,68.42 C258.13,75.78 250.23,83.58 243,91 227.26,107.14 210.43,125.22 195.64,141.42" class="edge"/><polygon class="arrow" points="198.49,143.64 188.9,148.84 193.16,138.79"/></g>
-    <g class="gray"><path d="M330.53,68.34 C335.25,75.39 339.42,83.1 342,91 354.81,130.18 381.35,170.99 336,289 334.64,292.53 333.1,296.02 331.4,299.46" class="edge-bg"/><path d="M330.53,68.34 C335.25,75.39 339.42,83.1 342,91 354.81,130.18 381.35,170.99 336,289 334.64,292.53 333.1,296.02 331.4,299.46" class="edge"/><polygon class="arrow" points="334.67,301 326.52,308.25 328.37,297.5"/></g>
-    <g class="gray"><path d="M173.05,228.12 C184.01,248.4 198.06,274.4 211.51,299.31" class="edge-bg"/><path d="M173.05,228.12 C184.01,248.4 198.06,274.4 211.51,299.31" class="edge"/><polygon class="arrow" points="214.67,297.57 216.39,308.34 208.33,300.99"/></g>
-    <g class="gray"><path d="M257,457.42 C257,485.91 257,518.65 257,547.39" class="edge-bg"/><path d="M257,457.42 C257,485.91 257,518.65 257,547.39" class="edge"/><polygon class="arrow" points="260.61,547.34 257,557.64 253.4,547.34"/></g>
-    <g class="ink"><rect class="node" x="187" y="0" width="228" height="68" rx="14"/><circle class="well" cx="218" cy="34" r="20"/><use xlink:href="#i-clock" transform="translate(204.8,20.8) scale(.55)"/><text x="322" y="40" class="main">Airflow scheduler</text></g>
-    <g class="violet"><rect class="node" x="0" y="152" width="306" height="76" rx="14"/><circle class="well" cx="31" cy="190" r="20"/><use xlink:href="#i-tune" transform="translate(17.8,176.8) scale(.55)"/><text x="174" y="184.5" class="main">Ray head and two workers</text><text x="174" y="207.5" class="sub">Hyperparameter trials</text></g>
-    <g class="green"><rect class="node" x="127.5" y="312" width="259" height="145" rx="14"/><circle class="well" cx="158.5" cy="384.5" r="20"/><use xlink:href="#i-db" transform="translate(145.3,371.3) scale(.55)"/><text x="278" y="344.5" class="main">MLflow tracking and</text><text x="278" y="367.5" class="main">registry</text><text x="278" y="390.5" class="sub">mlflow-postgres</text><text x="278" y="413.5" class="sub">StatefulSet</text><text x="278" y="436.5" class="sub">5 GiB artifact volume</text></g>
-    <g class="ink"><rect class="node" x="125" y="562" width="264" height="122" rx="14"/><circle class="well" cx="156" cy="623" r="20"/><use xlink:href="#i-chip" transform="translate(142.8,609.8) scale(.55)"/><text x="278" y="594.5" class="main">Inference API</text><text x="278" y="617.5" class="sub">TCP 80 and /healthz</text><text x="278" y="640.5" class="sub">Autoscale from 2 to 6</text><text x="278" y="663.5" class="sub">pods</text></g>
-    <g class="gray"><rect class="pill" x="247" y="95" width="89" height="30" rx="10"/><text x="291.5" y="115.6" class="badge">DAG run</text></g>
-    <g class="gray"><rect class="pill" x="365.44" y="175" width="153" height="30" rx="10"/><text x="441.94" y="195.6" class="badge">Logs and metrics</text></g>
-    <g class="gray"><rect class="pill" x="209" y="255" width="117" height="30" rx="10"/><text x="267.5" y="275.6" class="badge">Trial metrics</text></g>
-    <g class="gray"><rect class="pill" x="261" y="484" width="214" height="51" rx="10"/><text x="368" y="504.6" class="badge">medi-watch-readmission</text><text x="368" y="525.6" class="badge">@champion</text></g>
+  <rect x="1" y="1" width="950" height="878" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+    <g transform="translate(31 29)">
+  <g color="#8eb5ff"><path d="M452.15,74.58 C439.27,82.6 425.82,91.1 413.52,99.19 386.73,116.78 358.09,136.49 332.92,154.15" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M452.15,74.58 C439.27,82.6 425.82,91.1 413.52,99.19 386.73,116.78 358.09,136.49 332.92,154.15"/><polygon points="337.77,156.57 321.46,162.24 328.7,151.28" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M562.47,74.49 C570.5,82.18 577.6,90.58 581.99,99.19 603.79,141.9 648.95,186.38 571.78,315.01 569.46,318.86 566.84,322.66 563.95,326.41" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M562.47,74.49 C570.5,82.18 577.6,90.58 581.99,99.19 603.79,141.9 648.95,186.38 571.78,315.01 569.46,318.86 566.84,322.66 563.95,326.41"/><polygon points="569.51,328.09 555.65,335.99 558.79,324.28" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M294.48,248.65 C313.13,270.76 337.04,299.1 359.93,326.25" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M294.48,248.65 C313.13,270.76 337.04,299.1 359.93,326.25"/><polygon points="365.31,324.35 368.24,336.09 354.52,328.08" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M437.34,574.59 C437.34,605.64 437.34,641.33 437.34,672.66" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M437.34,574.59 C437.34,605.64 437.34,641.33 437.34,672.66"/><polygon points="443.49,672.6 437.34,683.83 431.22,672.6" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#dae8fa"><rect x="318.22" y="0" width="387.99" height="74.12" rx="37.06" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(336.72 21.56) scale(0.775)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="531.22" y="44.65" class="inverse" font-size="23">Airflow scheduler</text></g>
+  <g color="#8eb5ff"><rect x="0" y="165.68" width="520.73" height="82.84" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="260.36" y="202.61" class="main" font-size="22">Ray head and two workers</text><text x="260.36" y="226.62" class="detail" font-size="19">Hyperparameter trials</text></g>
+  <g color="#57e0cb"><text x="437.34" y="396.69" class="hero" font-size="26">MLflow tracking and registry</text><text x="437.34" y="424.7" class="detail" font-size="23">mlflow-postgres StatefulSet</text><text x="437.34" y="452.2" class="detail" font-size="23">5 GiB artifact volume</text><g transform="translate(326.34 494.13) scale(0.9250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18v43c0 17 60 17 60 0V18M11 31c0 16 60 16 60 0M11 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="41" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M23 55h4" stroke-width="3" opacity="0.9"/><path d="M90 18v43c0 17 60 17 60 0V18M90 31c0 16 60 16 60 0M90 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="120" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M102 55h4" stroke-width="3" opacity="0.9"/><path d="M169 18v43c0 17 60 17 60 0V18M169 31c0 16 60 16 60 0M169 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="199" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M181 55h4" stroke-width="3" opacity="0.9"/></g></g></g>
+  <g color="#dae8fa"><rect x="212.72" y="688.58" width="449.25" height="132.98" rx="66.49" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><text x="437.34" y="738.16" class="inverse" font-size="23">Inference API</text><text x="437.34" y="763.17" class="inverse detail" font-size="20">TCP 80 and /healthz</text><text x="437.34" y="787.67" class="inverse detail" font-size="20">Autoscale from 2 to 6 pods</text></g>
+  <g color="#8eb5ff"><rect x="420.33" y="103.55" width="151.45" height="32.7" rx="8" fill="#101b2a"/><text x="496.05" y="125.9" class="label" font-size="17.5">DAG run</text></g>
+  <g color="#57e0cb"><rect x="621.88" y="190.75" width="260.36" height="32.7" rx="8" fill="#101b2a"/><text x="752.06" y="213.1" class="label" font-size="17.5">Logs and metrics</text></g>
+  <g color="#57e0cb"><rect x="355.66" y="277.95" width="199.1" height="32.7" rx="8" fill="#101b2a"/><text x="455.21" y="300.3" class="label" font-size="17.5">Trial metrics</text></g>
+  <g color="#57e0cb"><rect x="444.15" y="603.56" width="364.17" height="55.59" rx="8" fill="#101b2a"/><text x="626.23" y="626.11" class="label" font-size="17.5">medi-watch-readmission</text><text x="626.23" y="648.61" class="label" font-size="17.5">@champion</text></g>
   </g>
 </svg>

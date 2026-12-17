@@ -6,7 +6,7 @@ and a chosen current batch. Three metrics per monitored feature:
 
 - **Wasserstein distance** (normalized by reference std): numeric features.
 - **Population Stability Index (PSI)**: reuses `helpers/drift_sim.py`.
-- **Kullback–Leibler (KL) divergence**: `KL(current ‖ reference)`.
+- **Kullback–Leibler (KL) divergence**: $`D_{\mathrm{KL}}(\mathrm{current}\parallel\mathrm{reference})`$.
 
 It complements the existing Airflow drift pipeline and Grafana. **No MLflow
 dependency.** Styled to match the medi-watch `README.html` design system
